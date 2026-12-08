@@ -1,0 +1,100 @@
+Имя поля	Описание поля
+title	Название журнала
+issns	ISSN журнала
+links	Ссылки (URL)
+level_2023	Уровень журнала в БС 2023
+level_2025	Уровень журнала в БС 2025
+level_2026	Уровень журнала в БС 2026
+wos_cc	Web of Science Core Collection (WoS CC)
+wos_update	Дата обновления WoS CC
+scopus	Scopus
+srcid	Идентификатор Scopus
+sc_update	Дата обновления Scopus
+rsci	Russian Science Citation Index (RSCI)
+sherpa	SHERPA ROMEO
+sherpa_id	Идентификатор SHERPA ROMEO
+sherpa_update	Дата обновления SHERPA ROMEO
+ajg21	AJG
+ajg_update	Дата обновления AJG
+doaj	DOAJ
+doaj_id	Идентификатор DOAJ
+doaj_update	Дата обновления DOAJ
+erih	ERIH PLUS
+erih_update	Дата обновления ERIH PLUS
+eclit	EconLit
+eclit_update	Дата обновления EconLit
+ecbiz	EconBiz
+ecbiz_update	Дата обновления EconBiz
+inspec	Inspec
+inspec_update	Дата обновления Inspec
+dblp	DBLP
+dblp_id	Идентификатор DBLP
+dblp_update	Дата обновления DBLP
+msn	MathSciNet
+msn_update	Дата обновления MathSciNet
+zbm	zbMath
+zbm_id	Идентификатор zbMath
+zbm_update	Дата обновления zbMath
+medline	MEDLINE
+medline_id	Идентификатор MEDLINE
+medline_update	Дата обновления MEDLINE
+embase	Embase
+embase_update	Дата обновления Embase
+agricola	AGRICOLA
+agricola_update	Дата обновления AGRICOLA
+cab	CAB Abstracts
+cab_update	Дата обновления CAB Abstracts
+cpx	Compendex
+cpx_update	Дата обновления Compendex
+georef	GeoRef
+georef_update	Дата обновления GeoRef
+geobase	GeoBase
+geobase_update	Дата обновления GeoBase
+oax	OpenAlex
+oax_id	Идентификатор OpenAlex
+oax_update	Дата обновления OpenAlex
+job	Journal Observatory
+job_id	Идентификатор Journal Observatory
+job_update	Дата обновления Journal Observatory
+abdc22	ABDC Journal Quality List
+abdc_update	Дата обновления ABDC Journal Quality List
+sudoc	Sudoc
+sudoc_id	Идентификатор Sudoc
+sudoc_update	Дата обновления Sudoc
+cref	Crossref
+cref_update	Дата обновления Crossref
+scilit	Scilit
+scilit_id	Идентификатор Scilit
+scilit_update	Дата обновления Scilit
+wikidata	Wikidata
+wikidata_id	Идентификатор Wikidata
+wikidata_update	Дата обновления Wikidata
+fatcat	Fatcat
+fatcat_id	Идентификатор Fatcat
+fatcat_update	Дата обновления Fatcat
+fsta	FSTA
+fsta_update	Дата обновления FSTA
+hsabs	Historical Abstracts
+hsabs_update	Дата обновления Historical Abstracts
+wpsa	Worldwide Political Science Abstracts
+wpsa_update	Дата обновления Worldwide Political Science Abstracts
+socabs	Sociological Abstracts
+socabs_update	Дата обновления Sociological Abstracts
+chim	Chimica
+chim_update	Дата обновления Chimica
+zoorec	Zoological Record
+zoorec_update	Дата обновления Zoological Record
+biabs	Biological Abstracts
+biabs_update	Дата обновления Biological Abstracts
+petro	Petroleum Abstracts (TULSA)
+petro_update	Дата обновления Petroleum Abstracts (TULSA)
+dnb	Немецкая национальная библиотека (DNB)
+dnb_id	Идентификатор DNB (IDN)
+dnb_update	Дата обновления DNB
+cas_core	CAS Core
+coden	Идентификатор CAS Core
+coden_update	Дата обновления CAS Core
+date_accepted	Дата включения в «Белый список»
+date_discontinued	Дата исключения из «Белого списка»
+state	Тип отметки
+notice	Примечание
